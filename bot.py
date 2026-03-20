@@ -5,10 +5,10 @@ import time
 import os
 
 # --- API KEYS (from environment variables) ---
-api_key = os.getenv("API_KEY")
-api_secret = os.getenv("API_SECRET")
+api_key = os.getenv("9BLQDK5996RIaOM4DSfE1cbfeIApikigCmLrFZFpuWjtPlKvs9cbDusNIEKwgxkN")
+api_secret = os.getenv("fGseDFVOTcura716dSJM1A513Dc71ouj3AIQTJAezY411MGiX1kKtcUtasLOxmPP")
 
-client = Client(api_key, api_secret)
+client = Client(9BLQDK5996RIaOM4DSfE1cbfeIApikigCmLrFZFpuWjtPlKvs9cbDusNIEKwgxkN, fGseDFVOTcura716dSJM1A513Dc71ouj3AIQTJAezY411MGiX1kKtcUtasLOxmPP)
 
 symbol = "ETHUSDT"
 capital = 1000
